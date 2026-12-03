@@ -1,0 +1,4 @@
+interface:
+  display_name: "高中物理组卷与审卷"
+  short_description: "按题源组高中物理试卷，独立审核题图、答案、评分点及版面"
+  default_prompt: "用 $physics-exam-workflow 审核这份物理试卷和参考答案，逐题独立验算并列出需要修改的地方。"
