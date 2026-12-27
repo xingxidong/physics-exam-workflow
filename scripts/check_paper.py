@@ -23,7 +23,7 @@ def main():
     args = parser.parse_args()
     if args.questions < 1 or not args.points.is_finite() or args.points <= 0:
         parser.error("题数与总分须为正数")
-    required = "题号 分值 考点 来源定位 母题定位 母题条件或设问 本卷改动 对解题的影响 独立复算记录 复查状态".split()
+    required = "题号 分值 考点 来源定位 母题定位 母题条件或设问 本卷改动 对解题的影响 图的同步记录 答案的同步记录 独立复算记录 复查状态".split()
     errors = []
     total = Decimal(0)
     with args.ledger.open(encoding="utf-8-sig", newline="") as stream:
