@@ -1,4 +1,4 @@
 interface:
-  display_name: "高中物理组卷与审卷"
-  short_description: "按题源组高中物理试卷，独立审核题图、答案、评分点及版面"
-  default_prompt: "用 $physics-exam-workflow 审核这份物理试卷和参考答案，逐题独立验算并列出需要修改的地方。"
+  display_name: "物理组卷与排版"
+  short_description: "编制并审阅高中物理试卷，按暖风版式交付可编辑 Word、印刷 PDF 及配图源码"
+  default_prompt: "用 $physics-exam-workflow 组一份高中物理试卷，按暖风版式排版，交付学生卷和评分标准的 Word、PDF 及可编辑源码。"
